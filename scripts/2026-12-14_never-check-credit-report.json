@@ -1,0 +1,88 @@
+{
+ "title": "What Happens If You Never Check Your Credit Report?",
+ "sources": [
+  "https://www.ftc.gov/news-events/press-releases/2013/02/ftc-study-five-percent-consumers-had-errors-their-credit-reports-could-result-less-favorable-terms",
+  "https://www.consumerfinance.gov/about-us/blog/common-errors-credit-report-and-how-get-them-fixed/"
+ ],
+ "exp": {
+  "topic": "habit-money",
+  "hook": "intro-alex",
+  "structure": "A_early_intro"
+ },
+ "scenes": [
+  {
+   "text": "This is Alex. Alex has never checked his credit report.",
+   "setting": "study",
+   "tod": "day",
+   "action": "think",
+   "props": [
+    "icon:credit_card"
+   ],
+   "focus": "icon"
+  },
+  {
+   "text": "Three big agencies keep a file on how he pays bills.",
+   "setting": "abstract",
+   "tod": "day",
+   "action": "point",
+   "props": [
+    "icon:credit_card"
+   ]
+  },
+  {
+   "text": "A government study found one in five people had an error.",
+   "setting": "office",
+   "tod": "day",
+   "action": "shock",
+   "props": [
+    "warning"
+   ]
+  },
+  {
+   "text": "About five percent had errors that could raise loan costs.",
+   "setting": "living",
+   "tod": "evening",
+   "action": "facepalm",
+   "props": [
+    "icon:price_tag"
+   ],
+   "focus": "icon"
+  },
+  {
+   "text": "Alex would never know. He would just pay more.",
+   "setting": "dark",
+   "tod": "night",
+   "action": "slump",
+   "props": [
+    "icon:cash"
+   ]
+  },
+  {
+   "text": "Free reports are available through a government-backed site.",
+   "setting": "office",
+   "tod": "day",
+   "action": "point",
+   "props": [
+    "icon:lock"
+   ]
+  },
+  {
+   "text": "Alex checks and spots a late payment that isn't his.",
+   "setting": "study",
+   "tod": "day",
+   "action": "shock",
+   "props": [
+    "warning"
+   ]
+  },
+  {
+   "text": "He files a dispute. Alex's file is clean again.",
+   "setting": "study",
+   "tod": "day",
+   "action": "type",
+   "props": [
+    "heart"
+   ]
+  }
+ ]
+}

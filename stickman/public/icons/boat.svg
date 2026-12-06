@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400"><g stroke="#14161a" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+<path d="M200 40 V250" fill="none" stroke-width="10"/>
+<polygon points="212,50 330,230 212,230" fill="#f8fafc"/>
+<polygon points="188,90 100,230 188,230" fill="#e2e8f0"/>
+<path d="M50 250 H350 L310 320 H90 Z" fill="#b91c1c"/>
+<path d="M30 355 Q75 330 120 355 T210 355 T300 355 T385 355" fill="none" stroke="#38bdf8" stroke-width="12"/>
+</g></svg>

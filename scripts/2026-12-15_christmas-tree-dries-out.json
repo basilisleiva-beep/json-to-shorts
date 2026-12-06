@@ -1,0 +1,85 @@
+{
+ "title": "What Happens If Your Christmas Tree Dries Out?",
+ "sources": [
+  "https://sfm.illinois.gov/currentfocus/winter-holiday-safety.html",
+  "https://www.nist.gov/fire/holiday-fire-safety",
+  "https://www.nist.gov/topics/fire/why-you-should-water-your-christmas-tree"
+ ],
+ "exp": {
+  "topic": "season-fire",
+  "hook": "question",
+  "structure": "B_current_question"
+ },
+ "scenes": [
+  {
+   "text": "What happens when your Christmas tree dries out?",
+   "setting": "living",
+   "tod": "evening",
+   "action": "think",
+   "props": [
+    "clock:fast"
+   ]
+  },
+  {
+   "text": "Tree fires are rare: about 155 home fires a year in the US.",
+   "setting": "living",
+   "tod": "evening",
+   "action": "idle",
+   "props": [
+    "icon:siren"
+   ]
+  },
+  {
+   "text": "But when one starts, it can grow very fast.",
+   "setting": "living",
+   "tod": "evening",
+   "action": "shock",
+   "props": [
+    "warning"
+   ]
+  },
+  {
+   "text": "A dry tree burns much faster than a watered one.",
+   "setting": "living",
+   "tod": "evening",
+   "action": "shock",
+   "props": [
+    "eyes"
+   ]
+  },
+  {
+   "text": "Lights, wires or cords played a part in over two in five.",
+   "setting": "living",
+   "tod": "evening",
+   "action": "point",
+   "props": [
+    "icon:lightning"
+   ]
+  },
+  {
+   "text": "More than a third of tree fires happen in January.",
+   "setting": "living",
+   "tod": "day",
+   "action": "shrug",
+   "props": [
+    "calendar:12"
+   ]
+  },
+  {
+   "text": "Fire experts say to keep the stand full of water.",
+   "setting": "living",
+   "tod": "day",
+   "action": "setglass",
+   "props": [
+    "icon:water_tap"
+   ]
+  },
+  {
+   "text": "How long does your tree stay up?",
+   "setting": "living",
+   "tod": "evening",
+   "action": "shrug",
+   "props": []
+  }
+ ]
+}

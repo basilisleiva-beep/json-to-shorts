@@ -1,0 +1,14 @@
+secrets/
+node_modules/
+out/
+__pycache__/
+*.log
+*.err
+*.bak*
+uploaded.json
+stats_log.csv
+stats_latest.txt
+analytics_latest.csv
+stickman/public/audio/
+stickman/src/props.json
+.venv/

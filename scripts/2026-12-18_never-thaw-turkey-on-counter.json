@@ -1,0 +1,85 @@
+{
+ "title": "What Happens If You Thaw a Turkey on the Counter?",
+ "sources": [
+  "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/happy-thanksgiving",
+  "https://extension.missouri.edu/publications/n550",
+  "https://ucanr.edu/node/134342"
+ ],
+ "exp": {
+  "topic": "season-food",
+  "hook": "intro-alex",
+  "structure": "A_early_intro"
+ },
+ "scenes": [
+  {
+   "text": "This is Alex. Alex leaves a frozen turkey on the counter.",
+   "setting": "kitchen",
+   "tod": "day",
+   "action": "idle",
+   "props": []
+  },
+  {
+   "text": "The outside warms up while the inside is still frozen.",
+   "setting": "kitchen",
+   "tod": "day",
+   "action": "point",
+   "props": [
+    "thermometer:0.7"
+   ]
+  },
+  {
+   "text": "Once it starts thawing, bacteria can start growing again.",
+   "setting": "kitchen",
+   "tod": "evening",
+   "action": "shock",
+   "props": [
+    "icon:germs"
+   ]
+  },
+  {
+   "text": "The USDA says the counter is not a safe place to thaw.",
+   "setting": "kitchen",
+   "tod": "day",
+   "action": "facepalm",
+   "props": [
+    "warning"
+   ]
+  },
+  {
+   "text": "Safe options are the fridge, cold water or the microwave.",
+   "setting": "kitchen",
+   "tod": "day",
+   "action": "think",
+   "props": [
+    "icon:fridge"
+   ]
+  },
+  {
+   "text": "In the fridge, allow about a day for every four to five pounds.",
+   "setting": "kitchen",
+   "tod": "day",
+   "action": "point",
+   "props": [
+    "calendar:12"
+   ]
+  },
+  {
+   "text": "Cook it to one hundred sixty-five degrees. Don't wash the raw bird.",
+   "setting": "kitchen",
+   "tod": "day",
+   "action": "point",
+   "props": [
+    "thermometer:0.9"
+   ]
+  },
+  {
+   "text": "Alex moves the turkey to the fridge. Now he waits.",
+   "setting": "kitchen",
+   "tod": "evening",
+   "action": "wave",
+   "props": [
+    "icon:fridge"
+   ]
+  }
+ ]
+}
